@@ -37,7 +37,8 @@ export async function capturePage(
       resolve();
     };
   });
-  frame.srcdoc = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><link rel="stylesheet" href="/studio-ui.css"><style>${PREVIEW_CSS}\n*,*::before,*::after{animation:none!important;transition:none!important}</style></head><body><div id="capture-root"></div></body></html>`;
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+  frame.srcdoc = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><link rel="stylesheet" href="${basePath}/studio-ui.css"><style>${PREVIEW_CSS}\n*,*::before,*::after{animation:none!important;transition:none!important}</style></head><body><div id="capture-root"></div></body></html>`;
   document.body.appendChild(frame);
   let root: ReturnType<typeof createRoot> | undefined;
   let assets: AssetSession | undefined;

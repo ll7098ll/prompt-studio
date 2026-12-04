@@ -118,8 +118,9 @@ export async function exportBundle(
   zip.file("component-specs.json", JSON.stringify(spec.components, null, 2));
   let componentCSS = "";
   if (typeof window !== "undefined") {
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
     const response = await fetch(
-      new URL("/studio-ui.css", window.location.href),
+      new URL(`${basePath}/studio-ui.css`, window.location.href),
     );
     if (!response.ok)
       throw Error(

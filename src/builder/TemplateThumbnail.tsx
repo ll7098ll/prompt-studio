@@ -17,7 +17,7 @@ export default function TemplateThumbnail({
   return (
     <Image
       className="b-template-thumbnail"
-      src={`/template-previews/${id}.png`}
+      src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/template-previews/${id}.png`}
       alt={`${name} 화면 예시`}
       width={960}
       height={640}

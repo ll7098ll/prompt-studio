@@ -6,7 +6,8 @@ import { PREVIEW_CSS } from "./preview-css";
 import { componentExample } from "./library";
 import type { Project } from "./model";
 import type { DesignFamily } from "./visual-presets";
-const HTML = `<!doctype html><html><head><link rel="stylesheet" href="/studio-ui.css"><style>${PREVIEW_CSS}\n.ui-root,.ui-page{min-height:0!important}body{overflow:hidden}*{animation:none!important;transition:none!important}</style></head><body><div id="tile"></div></body></html>`;
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const HTML = `<!doctype html><html><head><link rel="stylesheet" href="${BASE_PATH}/studio-ui.css"><style>${PREVIEW_CSS}\n.ui-root,.ui-page{min-height:0!important}body{overflow:hidden}*{animation:none!important;transition:none!important}</style></head><body><div id="tile"></div></body></html>`;
 export default function LiveThumbnail({
   id,
   theme,

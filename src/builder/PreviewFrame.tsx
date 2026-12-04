@@ -11,7 +11,8 @@ import type { PartSelection } from "./PartsPanel";
 import type { Layout } from "./model";
 import { findDropTarget, type DropTarget } from "./drop-target";
 
-const FRAME_HTML = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/studio-ui.css"><style>${PREVIEW_CSS}</style></head><body><div id="preview-root"></div></body></html>`;
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const FRAME_HTML = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="${BASE_PATH}/studio-ui.css"><style>${PREVIEW_CSS}</style></head><body><div id="preview-root"></div></body></html>`;
 export default function PreviewFrame({
   project,
   pageId,
