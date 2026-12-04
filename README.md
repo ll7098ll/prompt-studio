@@ -1,14 +1,62 @@
+<div align="center">
+
+![Prompt Studio Banner](./docs/assets/banner.svg)
+
 # Prompt Studio
 
-**아이디어를 화면으로 만들고, 구현에 필요한 설계를 AI에 전달하세요.**
+**아이디어를 화면으로 조립하고, 디자인 토큰·프롬프트 패키지(ZIP)를 AI에 전달하는 한국어 웹 편집기**  
+*Zero-Login Korean Visual UI Assembler & Structured AI Handoff Studio*
 
-로그인 없이 UI를 조립하는 한국어 웹 편집기입니다. 컴포넌트와 장면을 배치하고, 테마·미디어·반응형 화면을 다듬은 뒤 프롬프트·설계 JSON·디자인 토큰·기준 이미지가 담긴 ZIP을 내보냅니다. 프로젝트와 업로드 파일은 사용자의 브라우저에 저장됩니다.
+![Next.js](https://img.shields.io/badge/Next.js-Static_Export-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-Strict_Tested-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tests](https://img.shields.io/badge/Tests-51_Unit_Tests_Pass-059669?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-7C3AED?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-7C3AED?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/prompt-studio/)
 
-![Prompt Studio 개요: 조립, 디자인, 미리보기, AI 전달](docs/images/project-overview.svg)
+[🌐 라이브 데모](https://ll7098ll.github.io/prompt-studio/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
 
-[사용 가이드](docs/USER_GUIDE.md) · [설치와 개발](docs/DEVELOPMENT.md) · [구조와 도식](docs/ARCHITECTURE.md) · [전체 문서](docs/README.md) · [GitHub 업로드](docs/GITHUB_UPLOAD.md)
+</div>
 
-이번 업로드본의 앱 소스는 [검증 기록](docs/VALIDATION.md)의 커밋을 기준으로 합니다. 같은 작업 공간에서 진행 중인 후속 기능은 검증이 끝난 뒤 별도 패키지로 갱신합니다.
+---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="로그인 없는 시각적 UI · 스토리 장면 편집" />
+      <strong>로그인 없는 시각적 UI · 스토리 장면 편집</strong><br/><br/>
+      컴포넌트, 레이아웃, 반응형 브레이크포인트와 스토리 장면을 브라우저 안에서 직관적으로 배치·편집합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="DTCG 디자인 토큰 & 8종 비주얼 팩" />
+      <strong>DTCG 디자인 토큰 & 8종 비주얼 팩</strong><br/><br/>
+      WCAG 4.5:1 대비를 검증한 라이트/다크 디자인 토큰과 테마 팩, 로컬 폰트·미디어 자산을 자유롭게 조합합니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="모션 타임라인 & 실시간 미리보기 캡처" />
+      <strong>모션 타임라인 & 실시간 미리보기 캡처</strong><br/><br/>
+      스크롤 연동 모션과 인터랙티브 폼을 미리보기 프레임에서 확인하고 기준 스크린샷을 자동 렌더링합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="원클릭 AI Handoff ZIP 패키지 내보내기" />
+      <strong>원클릭 AI Handoff ZIP 패키지 내보내기</strong><br/><br/>
+      START_HERE.md, ui-spec.json, theme.tokens.json, 참조 CSS, 스크린샷을 포함한 코딩 에이전트 전용 ZIP을 생성합니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![Prompt Studio Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 화면 미리보기
 

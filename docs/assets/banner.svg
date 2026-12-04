@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none" role="img" aria-label="Prompt Studio Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1117"/>
+      <stop offset="55%" stop-color="#151822"/>
+      <stop offset="100%" stop-color="#1B1F2E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="84%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="14%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#dotgrid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Left Brand Logo Mark -->
+  <g transform="translate(56, 68)">
+    <rect width="72" height="72" rx="18" fill="#151822"/>
+    <rect x="1" y="1" width="70" height="70" rx="17" stroke="#7C3AED" stroke-opacity="0.38" stroke-width="1.8"/>
+    
+    <rect x="17" y="17" width="17" height="17" rx="5" fill="#F5F5F4"/>
+    <rect x="38" y="17" width="17" height="17" rx="5" fill="#7C3AED" fill-opacity="0.35" stroke="#7C3AED" stroke-width="1.8"/>
+    <rect x="17" y="38" width="17" height="17" rx="5" fill="#A78BFA" fill-opacity="0.35" stroke="#A78BFA" stroke-width="1.8"/>
+    <rect x="38" y="38" width="17" height="17" rx="5" fill="#7C3AED"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(148, 74)">
+    <text x="0" y="34" fill="#F8FAFC" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="-0.02em">Prompt Studio</text>
+    <rect x="317" y="9" width="136" height="24" rx="12" fill="#7C3AED" fill-opacity="0.18" stroke="#7C3AED" stroke-opacity="0.5"/>
+    <text x="385" y="25" fill="#A78BFA" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">Next.js Export</text>
+    <text x="0" y="66" fill="#A1A1AA" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="16.5" font-weight="500">로그인 없이 컴포넌트·장면·테마·모션을 조립해 코딩 AI용 설계 ZIP 패키지를 내보내는 스튜디오</text>
+  </g>
+
+  <!-- Feature Pills -->
+  <g transform="translate(56, 188)" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="173" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="17" cy="18" r="4" fill="#7C3AED"/>
+    <text x="29" y="22.5" fill="#E4E4E7">시각적 UI·장면 조립</text>
+    <rect x="183" y="0" width="151" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="200" cy="18" r="4" fill="#A78BFA"/>
+    <text x="212" y="22.5" fill="#E4E4E7">DTCG 디자인 토큰</text>
+    <rect x="344" y="0" width="181" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="361" cy="18" r="4" fill="#38BDF8"/>
+    <text x="373" y="22.5" fill="#E4E4E7">51개 단위 테스트 통과</text>
+    <rect x="535" y="0" width="151" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="552" cy="18" r="4" fill="#10B981"/>
+    <text x="564" y="22.5" fill="#E4E4E7">AI Handoff ZIP</text>
+  </g>
+
+  <!-- Footer Tech Meta -->
+  <text x="56" y="268" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="11.5">Next.js Static Export · React · TypeScript · Tailwind CSS · Local-First</text>
+
+  <!-- Right Stylized Preview Card -->
+  <g transform="translate(812, 46)">
+    
+    <rect width="332" height="228" rx="14" fill="#1C1E26" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+    <rect width="332" height="28" rx="14" fill="#252834"/>
+    <rect y="14" width="332" height="14" fill="#252834"/>
+    <circle cx="16" cy="14" r="3.5" fill="#FF5F56"/>
+    <circle cx="28" cy="14" r="3.5" fill="#FFBD2E"/>
+    <circle cx="40" cy="14" r="3.5" fill="#27C93F"/>
+    <rect x="104" y="8" width="124" height="12" rx="6" fill="#14161D"/>
+    <text x="166" y="17" fill="#A1A1AA" font-family="'JetBrains Mono', monospace" font-size="8" text-anchor="middle">/prompt-studio/</text>
+    <rect x="12" y="38" width="52" height="178" rx="8" fill="#141620" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="20" y="48" width="36" height="16" rx="4" fill="#7C3AED" fill-opacity="0.3" stroke="#7C3AED"/>
+    <rect x="20" y="72" width="36" height="14" rx="4" fill="#252836"/>
+    <rect x="20" y="94" width="36" height="14" rx="4" fill="#252836"/>
+    <rect x="20" y="116" width="36" height="14" rx="4" fill="#252836"/>
+    <rect x="72" y="38" width="248" height="178" rx="8" fill="#11131B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="84" y="48" width="224" height="24" rx="5" fill="#1F2230" stroke="#A78BFA" stroke-opacity="0.5"/>
+    <rect x="94" y="57" width="84" height="6" rx="3" fill="#F8FAFC" fill-opacity="0.8"/>
+    <rect x="258" y="54" width="40" height="12" rx="4" fill="#7C3AED"/>
+    <rect x="84" y="82" width="106" height="54" rx="6" fill="#1F2230" stroke="#7C3AED" stroke-opacity="0.45"/>
+    <rect x="94" y="94" width="46" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="94" y="108" width="68" height="14" rx="4" fill="#7C3AED"/>
+    <rect x="202" y="82" width="106" height="54" rx="6" fill="#1F2230" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <path d="M214 124 L232 110 L250 116 L272 96 L294 102" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="84" y="146" width="224" height="60" rx="6" fill="#1F2230" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect x="94" y="158" width="204" height="8" rx="2.5" fill="#2D3142"/>
+    <rect x="94" y="172" width="176" height="8" rx="2.5" fill="#262938"/>
+    <rect x="94" y="186" width="142" height="8" rx="2.5" fill="#262938"/>
+  </g>
+</svg>
