@@ -9,7 +9,7 @@
 
 ![Next.js](https://img.shields.io/badge/Next.js-Static_Export-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-Strict_Tested-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tests](https://img.shields.io/badge/Tests-51_Unit_Tests_Pass-059669?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-7C3AED?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-7C3AED?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/prompt-studio/)
 
-[🌐 라이브 데모](https://ll7098ll.github.io/prompt-studio/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[🌐 라이브 데모](https://ll7098ll.github.io/prompt-studio/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#빠른-시작) · [📁 프로젝트 구조](#기술과-구조)
 
 </div>
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -56,15 +56,13 @@
 
 ---
 
-## 📖 상세 안내 및 가이드
-
 ## 화면 미리보기
 
 ![Prompt Studio의 컴포넌트 라이브러리, 캔버스, 속성 패널](docs/images/studio-editor.png)
 
 현재 소스의 정적 빌드를 Microsoft Edge에서 실행해 캡처한 브랜드 랜딩 편집 화면입니다. [화면과 이미지 설명](docs/images/README.md)에서 추가 화면과 제작 방법을 확인할 수 있습니다.
 
-## 주요 기능
+## 🧩 세부 편집 기능
 
 | 기능        | 지원 범위                                                              |
 | ----------- | ---------------------------------------------------------------------- |
